@@ -1,0 +1,76 @@
+model_name,text,actual_label,predicted_label
+logreg,"i expected this comeback to be messy, but the melodies kept growing on me and now i replay half the album",positive,positive
+logreg,"i expected this comeback to be messy, but the vocal layering makes the whole record feel richer with each listen",positive,negative
+logreg,"i expected this comeback to be messy, but the quieter songs ended up being the highlight for me",positive,negative
+logreg,"i expected this comeback to be messy, but the chorus on swim stays in my head for hours",positive,positive
+logreg,"i expected this comeback to be messy, but the sequencing makes more sense the more i sit with it",positive,negative
+logreg,"i expected this comeback to be messy, but the emotional payoff lands harder than i expected",positive,negative
+logreg,"i expected this comeback to be messy, but the album feels ambitious in a way that actually works",positive,positive
+logreg,"i expected this comeback to be messy, but the songs have more depth than the first reactions suggested",positive,negative
+logreg,"at first i was unsure, yet the melodies kept growing on me and now i replay half the album",positive,positive
+logreg,"at first i was unsure, yet the vocal layering makes the whole record feel richer with each listen",positive,positive
+logreg,"at first i was unsure, yet the quieter songs ended up being the highlight for me",positive,negative
+logreg,"at first i was unsure, yet the chorus on swim stays in my head for hours",positive,positive
+logreg,"at first i was unsure, yet the sequencing makes more sense the more i sit with it",positive,positive
+logreg,"at first i was unsure, yet the emotional payoff lands harder than i expected",positive,negative
+logreg,"at first i was unsure, yet the album feels ambitious in a way that actually works",positive,positive
+logreg,"at first i was unsure, yet the songs have more depth than the first reactions suggested",positive,negative
+logreg,"even after the hype cooled down, the melodies kept growing on me and now i replay half the album",positive,positive
+logreg,"even after the hype cooled down, the vocal layering makes the whole record feel richer with each listen",positive,positive
+logreg,"even after the hype cooled down, the quieter songs ended up being the highlight for me",positive,negative
+logreg,"even after the hype cooled down, the chorus on swim stays in my head for hours",positive,positive
+logreg,"even after the hype cooled down, the sequencing makes more sense the more i sit with it",positive,negative
+logreg,"even after the hype cooled down, the emotional payoff lands harder than i expected",positive,negative
+logreg,"even after the hype cooled down, the album feels ambitious in a way that actually works",positive,positive
+logreg,"even after the hype cooled down, the songs have more depth than the first reactions suggested",positive,negative
+logreg,"i wanted to defend this release, but most of the hooks still feel flat to me",negative,negative
+naive_bayes,"i expected this comeback to be messy, but the melodies kept growing on me and now i replay half the album",positive,positive
+naive_bayes,"i expected this comeback to be messy, but the vocal layering makes the whole record feel richer with each listen",positive,negative
+naive_bayes,"i expected this comeback to be messy, but the quieter songs ended up being the highlight for me",positive,negative
+naive_bayes,"i expected this comeback to be messy, but the chorus on swim stays in my head for hours",positive,positive
+naive_bayes,"i expected this comeback to be messy, but the sequencing makes more sense the more i sit with it",positive,negative
+naive_bayes,"i expected this comeback to be messy, but the emotional payoff lands harder than i expected",positive,negative
+naive_bayes,"i expected this comeback to be messy, but the album feels ambitious in a way that actually works",positive,negative
+naive_bayes,"i expected this comeback to be messy, but the songs have more depth than the first reactions suggested",positive,negative
+naive_bayes,"at first i was unsure, yet the melodies kept growing on me and now i replay half the album",positive,positive
+naive_bayes,"at first i was unsure, yet the vocal layering makes the whole record feel richer with each listen",positive,positive
+naive_bayes,"at first i was unsure, yet the quieter songs ended up being the highlight for me",positive,negative
+naive_bayes,"at first i was unsure, yet the chorus on swim stays in my head for hours",positive,positive
+naive_bayes,"at first i was unsure, yet the sequencing makes more sense the more i sit with it",positive,positive
+naive_bayes,"at first i was unsure, yet the emotional payoff lands harder than i expected",positive,negative
+naive_bayes,"at first i was unsure, yet the album feels ambitious in a way that actually works",positive,positive
+naive_bayes,"at first i was unsure, yet the songs have more depth than the first reactions suggested",positive,neutral
+naive_bayes,"even after the hype cooled down, the melodies kept growing on me and now i replay half the album",positive,positive
+naive_bayes,"even after the hype cooled down, the vocal layering makes the whole record feel richer with each listen",positive,positive
+naive_bayes,"even after the hype cooled down, the quieter songs ended up being the highlight for me",positive,negative
+naive_bayes,"even after the hype cooled down, the chorus on swim stays in my head for hours",positive,positive
+naive_bayes,"even after the hype cooled down, the sequencing makes more sense the more i sit with it",positive,negative
+naive_bayes,"even after the hype cooled down, the emotional payoff lands harder than i expected",positive,negative
+naive_bayes,"even after the hype cooled down, the album feels ambitious in a way that actually works",positive,positive
+naive_bayes,"even after the hype cooled down, the songs have more depth than the first reactions suggested",positive,neutral
+naive_bayes,"i wanted to defend this release, but most of the hooks still feel flat to me",negative,negative
+svm,"i expected this comeback to be messy, but the melodies kept growing on me and now i replay half the album",positive,positive
+svm,"i expected this comeback to be messy, but the vocal layering makes the whole record feel richer with each listen",positive,negative
+svm,"i expected this comeback to be messy, but the quieter songs ended up being the highlight for me",positive,negative
+svm,"i expected this comeback to be messy, but the chorus on swim stays in my head for hours",positive,positive
+svm,"i expected this comeback to be messy, but the sequencing makes more sense the more i sit with it",positive,negative
+svm,"i expected this comeback to be messy, but the emotional payoff lands harder than i expected",positive,negative
+svm,"i expected this comeback to be messy, but the album feels ambitious in a way that actually works",positive,negative
+svm,"i expected this comeback to be messy, but the songs have more depth than the first reactions suggested",positive,negative
+svm,"at first i was unsure, yet the melodies kept growing on me and now i replay half the album",positive,positive
+svm,"at first i was unsure, yet the vocal layering makes the whole record feel richer with each listen",positive,positive
+svm,"at first i was unsure, yet the quieter songs ended up being the highlight for me",positive,negative
+svm,"at first i was unsure, yet the chorus on swim stays in my head for hours",positive,positive
+svm,"at first i was unsure, yet the sequencing makes more sense the more i sit with it",positive,positive
+svm,"at first i was unsure, yet the emotional payoff lands harder than i expected",positive,negative
+svm,"at first i was unsure, yet the album feels ambitious in a way that actually works",positive,positive
+svm,"at first i was unsure, yet the songs have more depth than the first reactions suggested",positive,neutral
+svm,"even after the hype cooled down, the melodies kept growing on me and now i replay half the album",positive,positive
+svm,"even after the hype cooled down, the vocal layering makes the whole record feel richer with each listen",positive,positive
+svm,"even after the hype cooled down, the quieter songs ended up being the highlight for me",positive,negative
+svm,"even after the hype cooled down, the chorus on swim stays in my head for hours",positive,positive
+svm,"even after the hype cooled down, the sequencing makes more sense the more i sit with it",positive,positive
+svm,"even after the hype cooled down, the emotional payoff lands harder than i expected",positive,negative
+svm,"even after the hype cooled down, the album feels ambitious in a way that actually works",positive,positive
+svm,"even after the hype cooled down, the songs have more depth than the first reactions suggested",positive,neutral
+svm,"i wanted to defend this release, but most of the hooks still feel flat to me",negative,negative

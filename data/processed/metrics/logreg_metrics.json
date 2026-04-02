@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.713,
+  "macro_f1": 0.715,
+  "weighted_f1": 0.715,
+  "macro_precision": 0.7356,
+  "macro_recall": 0.713,
+  "n_samples": 108,
+  "model_name": "logreg",
+  "evaluation_split": "challenge_holdout"
+}

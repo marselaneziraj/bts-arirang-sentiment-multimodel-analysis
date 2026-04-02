@@ -1,0 +1,4 @@
+accuracy,macro_f1,weighted_f1,macro_precision,macro_recall,n_samples,model_name,evaluation_split
+0.7315,0.7299,0.7299,0.7296,0.7315,108,naive_bayes,challenge_holdout
+0.7222,0.7213,0.7213,0.7217,0.7222,108,svm,challenge_holdout
+0.713,0.715,0.715,0.7356,0.713,108,logreg,challenge_holdout

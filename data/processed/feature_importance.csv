@@ -1,0 +1,121 @@
+model,class,direction,term,weight
+logreg,negative,positive,not,0.30909631495909123
+logreg,negative,positive,than,0.30345760242426983
+logreg,negative,positive,it,0.2714040022908795
+logreg,negative,positive,than it,0.25428227155825195
+logreg,negative,positive,too,0.24075560703539323
+logreg,negative,positive,fully,0.23396220976482354
+logreg,negative,positive,never,0.23396220976482354
+logreg,negative,positive,never fully,0.23396220976482354
+logreg,negative,positive,expected,0.2311652096399554
+logreg,negative,positive,but,0.2295799184257828
+logreg,negative,positive,hurts the,0.22456744760509473
+logreg,negative,positive,pacing hurts,0.22456744760509473
+logreg,negative,positive,the pacing,0.22456744760509473
+logreg,negative,positive,hurts,0.22456744760509473
+logreg,negative,positive,pacing,0.22456744760509473
+logreg,negative,positive,sharper songwriting,0.20097018066684308
+logreg,negative,positive,miss the,0.20097018066684308
+logreg,negative,positive,miss,0.20097018066684308
+logreg,negative,positive,sharper,0.20097018066684308
+logreg,negative,positive,songwriting from,0.20097018066684308
+logreg,negative,negative,on,-0.3306219102812975
+logreg,negative,negative,are,-0.30451291010354214
+logreg,negative,negative,is,-0.2670083970508747
+logreg,negative,negative,this album,-0.25178081545932335
+logreg,negative,negative,album,-0.23807725233127278
+logreg,negative,negative,and,-0.19710830485893016
+logreg,negative,negative,bts,-0.18418082695253393
+logreg,negative,negative,huge,-0.16175662292304294
+logreg,negative,negative,will,-0.15713541657227476
+logreg,negative,negative,this,-0.14966982333260678
+logreg,negative,negative,am,-0.144446233479489
+logreg,negative,negative,time,-0.14416613393898542
+logreg,negative,negative,album is,-0.1386328586228172
+logreg,negative,negative,on this,-0.13829743540241204
+logreg,negative,negative,my,-0.13684845823003733
+logreg,negative,negative,bts releases,-0.13208891202256853
+logreg,negative,negative,releases,-0.13208891202256853
+logreg,negative,negative,more,-0.13208267739518503
+logreg,negative,negative,it will,-0.13125820635518773
+logreg,negative,negative,the rollout,-0.12968947919337123
+logreg,neutral,positive,has,0.33353503404817103
+logreg,neutral,positive,will,0.31282362914441686
+logreg,neutral,positive,am,0.28879055575497425
+logreg,neutral,positive,the rollout,0.27027276603506917
+logreg,neutral,positive,rollout,0.27027276603506917
+logreg,neutral,positive,more,0.2614628315041501
+logreg,neutral,positive,it will,0.2567670272836599
+logreg,neutral,positive,reactions,0.254940557432845
+logreg,neutral,positive,some,0.2499533707781326
+logreg,neutral,positive,others,0.24258896615509726
+logreg,neutral,positive,there,0.21556121927756522
+logreg,neutral,positive,more than,0.20984722197862676
+logreg,neutral,positive,both,0.20407966732637373
+logreg,neutral,positive,album has,0.20244034073992515
+logreg,neutral,positive,plenty,0.20244034073992515
+logreg,neutral,positive,has plenty,0.20244034073992515
+logreg,neutral,positive,analyze,0.20244034073992515
+logreg,neutral,positive,plenty to,0.20244034073992515
+logreg,neutral,positive,to analyze,0.20244034073992515
+logreg,neutral,positive,lot,0.19798884676097392
+logreg,neutral,negative,feels,-0.2916780847259144
+logreg,neutral,negative,the,-0.18167397073459648
+logreg,neutral,negative,it feels,-0.16975931390952245
+logreg,neutral,negative,emotional,-0.1657481141745932
+logreg,neutral,negative,comeback feels,-0.1544565458371573
+logreg,neutral,negative,not,-0.14092662514825052
+logreg,neutral,negative,most,-0.13564749652105568
+logreg,neutral,negative,most of,-0.13564749652105568
+logreg,neutral,negative,songwriting,-0.13244823794346328
+logreg,neutral,negative,of,-0.1312180163180107
+logreg,neutral,negative,replaying,-0.12492981053915045
+logreg,neutral,negative,than it,-0.1223272479817755
+logreg,neutral,negative,of the,-0.12125817443224854
+logreg,neutral,negative,too,-0.11820036436280135
+logreg,neutral,negative,album feels,-0.11690160498671032
+logreg,neutral,negative,by,-0.11614109739034792
+logreg,neutral,negative,sound,-0.11574653238517309
+logreg,neutral,negative,keep,-0.11411965460425329
+logreg,neutral,negative,love,-0.11373272669794378
+logreg,neutral,negative,was,-0.11129877385419057
+logreg,positive,positive,is,0.333404192299854
+logreg,positive,positive,without,0.23768698274428904
+logreg,positive,positive,the,0.2362119697471406
+logreg,positive,positive,bts,0.2318517960652033
+logreg,positive,positive,harmonies are,0.22932873787353425
+logreg,positive,positive,the harmonies,0.22932873787353425
+logreg,positive,positive,harmonies,0.22932873787353425
+logreg,positive,positive,gorgeous,0.22932873787353425
+logreg,positive,positive,are gorgeous,0.22932873787353425
+logreg,positive,positive,this,0.22087963389391166
+logreg,positive,positive,especially,0.21033847542636308
+logreg,positive,positive,swim,0.21033847542636308
+logreg,positive,positive,especially on,0.21033847542636308
+logreg,positive,positive,on swim,0.21033847542636308
+logreg,positive,positive,is amazing,0.2096150010855077
+logreg,positive,positive,amazing,0.2096150010855077
+logreg,positive,positive,the energy,0.2096150010855077
+logreg,positive,positive,energy is,0.2096150010855077
+logreg,positive,positive,energy,0.2096150010855077
+logreg,positive,positive,album,0.20773507697692742
+logreg,positive,negative,it,-0.3182989259114397
+logreg,positive,negative,some,-0.2920628490439236
+logreg,positive,negative,than,-0.2679590208194259
+logreg,positive,negative,has,-0.23540610108512317
+logreg,positive,negative,for me,-0.18155884409328707
+logreg,positive,negative,to,-0.17707847334806853
+logreg,positive,negative,but,-0.16978123511751153
+logreg,positive,negative,moments,-0.16939784928826368
+logreg,positive,negative,not,-0.16816968981084066
+logreg,positive,negative,after,-0.16245274169143326
+logreg,positive,negative,few,-0.15901570330205678
+logreg,positive,negative,will,-0.155688212572142
+logreg,positive,negative,be,-0.14537005497354266
+logreg,positive,negative,am,-0.1443443222754852
+logreg,positive,negative,the rollout,-0.140583286841698
+logreg,positive,negative,rollout,-0.140583286841698
+logreg,positive,negative,tracks,-0.13355747090647097
+logreg,positive,negative,see,-0.13287207922281827
+logreg,positive,negative,than it,-0.13195502357647637
+logreg,positive,negative,more,-0.1293801541089651

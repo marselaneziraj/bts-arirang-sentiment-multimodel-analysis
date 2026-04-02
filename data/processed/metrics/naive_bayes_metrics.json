@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.7315,
+  "macro_f1": 0.7299,
+  "weighted_f1": 0.7299,
+  "macro_precision": 0.7296,
+  "macro_recall": 0.7315,
+  "n_samples": 108,
+  "model_name": "naive_bayes",
+  "evaluation_split": "challenge_holdout"
+}

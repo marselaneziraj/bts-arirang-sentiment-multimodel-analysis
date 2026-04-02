@@ -1,0 +1,401 @@
+id,source,text,label,author,created_at,url,likes_or_upvotes
+1,youtube,This comeback feels ambitious and surprisingly cohesive. The harmonies are gorgeous. first listen reaction.,positive,user_4657,2026-03-22T23:06:00Z,https://example.com/post/1,4467
+2,youtube,This BTS comeback feels worth the wait. This is the kind of comeback I hoped for.,positive,user_2535,2026-03-23T07:32:00Z,https://example.com/post/2,4931
+3,critic,ARIRANG is stunning from start to finish. The album feels global and intimate at the same time. the visuals also helped the experience.,positive,user_9928,2026-03-26T07:28:00Z,https://example.com/post/3,4827
+4,youtube,This album is easily one of my favorite BTS releases. especially on Swim.,positive,user_7924,2026-03-25T08:09:00Z,https://example.com/post/4,1763
+5,youtube,The chorus on this song is addictive and uplifting. I was impressed by the sequencing. i need to revisit this.,positive,user_6881,2026-03-25T19:16:00Z,https://example.com/post/5,355
+6,reddit,I was smiling through most of the album. The bridge is incredible.,positive,user_2291,2026-03-28T09:53:00Z,https://example.com/post/6,2962
+7,youtube,Every listen makes me appreciate the songwriting more. The energy is amazing.,positive,user_4733,2026-03-24T02:54:00Z,https://example.com/post/7,1907
+8,reddit,BTS delivered a comeback that feels huge and sincere. The harmonies are gorgeous.,positive,user_6977,2026-03-22T11:22:00Z,https://example.com/post/8,1716
+9,critic,This comeback feels ambitious and surprisingly cohesive. The album art and sound fit each other well.,positive,user_2169,2026-03-29T20:10:00Z,https://example.com/post/9,4375
+10,reddit,I was smiling through most of the album. The energy is amazing. i need to revisit this.,positive,user_4598,2026-03-30T10:53:00Z,https://example.com/post/10,458
+11,reddit,I love how confident and mature the group sounds on ARIRANG. especially on Swim.,positive,user_5386,2026-03-21T06:58:00Z,https://example.com/post/11,4646
+12,reddit,This record sounds fresh without losing the BTS identity. I was impressed by the sequencing. i need to revisit this.,positive,user_8517,2026-03-22T08:08:00Z,https://example.com/post/12,2020
+13,critic,I was smiling through most of the album. The album feels global and intimate at the same time.,positive,user_8019,2026-03-29T12:23:00Z,https://example.com/post/13,1796
+14,youtube,The production on this album is polished and emotional. The album feels global and intimate at the same time.,positive,user_2796,2026-03-22T20:10:00Z,https://example.com/post/14,3458
+15,critic,Every listen makes me appreciate the songwriting more. The harmonies are gorgeous.,positive,user_8668,2026-03-28T08:35:00Z,https://example.com/post/15,94
+16,critic,This comeback feels ambitious and surprisingly cohesive. The harmonies are gorgeous.,positive,user_5371,2026-03-30T10:07:00Z,https://example.com/post/16,2404
+17,critic,I keep replaying this album because the melodies are so strong. It feels emotional without sounding forced.,positive,user_5315,2026-03-28T05:32:00Z,https://example.com/post/17,871
+18,critic,BTS delivered a comeback that feels huge and sincere. The album art and sound fit each other well.,positive,user_4258,2026-03-22T11:48:00Z,https://example.com/post/18,1323
+19,critic,The album exceeded my expectations in the best way. The album feels global and intimate at the same time.,positive,user_6310,2026-03-27T00:07:00Z,https://example.com/post/19,2973
+20,critic,This record sounds fresh without losing the BTS identity. The album art and sound fit each other well. this surprised me.,positive,user_2290,2026-03-21T23:31:00Z,https://example.com/post/20,566
+21,youtube,The chorus on this song is addictive and uplifting. The album feels global and intimate at the same time.,positive,user_8787,2026-03-28T05:16:00Z,https://example.com/post/21,4322
+22,youtube,BTS delivered a comeback that feels huge and sincere. This is the kind of comeback I hoped for.,positive,user_9835,2026-03-31T22:12:00Z,https://example.com/post/22,2553
+23,critic,I keep replaying this album because the melodies are so strong. I was impressed by the sequencing.,positive,user_8397,2026-03-21T07:14:00Z,https://example.com/post/23,524
+24,youtube,The vocals are beautiful and the songs stay with me. especially on Swim.,positive,user_4608,2026-03-20T02:45:00Z,https://example.com/post/24,482
+25,reddit,I love how confident and mature the group sounds on ARIRANG. The harmonies are gorgeous.,positive,user_2160,2026-03-28T07:17:00Z,https://example.com/post/25,3976
+26,critic,I love how confident and mature the group sounds on ARIRANG. The album feels global and intimate at the same time. the fandom is going to talk about this for weeks.,positive,user_8744,2026-03-23T15:51:00Z,https://example.com/post/26,3334
+27,reddit,I love how confident and mature the group sounds on ARIRANG. The harmonies are gorgeous. i need to revisit this.,positive,user_7939,2026-03-26T14:55:00Z,https://example.com/post/27,443
+28,reddit,This comeback feels ambitious and surprisingly cohesive. The harmonies are gorgeous. the visuals also helped the experience.,positive,user_2790,2026-03-23T06:12:00Z,https://example.com/post/28,4393
+29,reddit,"ARIRANG feels heartfelt, cinematic, and memorable. It feels emotional without sounding forced.",positive,user_8579,2026-03-23T02:28:00Z,https://example.com/post/29,4508
+30,critic,This BTS comeback feels worth the wait. especially on Swim.,positive,user_1241,2026-03-21T07:10:00Z,https://example.com/post/30,3329
+31,youtube,"ARIRANG feels heartfelt, cinematic, and memorable. The bridge is incredible. i need to revisit this.",positive,user_3697,2026-03-26T00:24:00Z,https://example.com/post/31,2172
+32,critic,This record sounds fresh without losing the BTS identity. The bridge is incredible.,positive,user_8973,2026-03-22T06:18:00Z,https://example.com/post/32,1783
+33,youtube,ARIRANG is stunning from start to finish. This is the kind of comeback I hoped for.,positive,user_6138,2026-03-20T01:37:00Z,https://example.com/post/33,3905
+34,youtube,The album exceeded my expectations in the best way. The album feels global and intimate at the same time. the fandom is going to talk about this for weeks.,positive,user_4044,2026-03-21T19:04:00Z,https://example.com/post/34,1926
+35,critic,I keep replaying this album because the melodies are so strong. The harmonies are gorgeous.,positive,user_5033,2026-03-29T19:02:00Z,https://example.com/post/35,671
+36,reddit,I keep replaying this album because the melodies are so strong. This is the kind of comeback I hoped for.,positive,user_5272,2026-03-23T21:45:00Z,https://example.com/post/36,2573
+37,critic,I love how confident and mature the group sounds on ARIRANG. The album art and sound fit each other well.,positive,user_5915,2026-03-27T10:59:00Z,https://example.com/post/37,594
+38,critic,ARIRANG is stunning from start to finish. The bridge is incredible.,positive,user_2638,2026-03-21T17:13:00Z,https://example.com/post/38,4144
+39,youtube,This album is easily one of my favorite BTS releases. It feels emotional without sounding forced.,positive,user_5002,2026-03-25T09:10:00Z,https://example.com/post/39,3589
+40,critic,BTS delivered a comeback that feels huge and sincere. The album feels global and intimate at the same time.,positive,user_9666,2026-03-20T21:52:00Z,https://example.com/post/40,4543
+41,youtube,This album is easily one of my favorite BTS releases. The harmonies are gorgeous.,positive,user_5333,2026-03-21T03:47:00Z,https://example.com/post/41,4532
+42,youtube,The production on this album is polished and emotional. The album art and sound fit each other well.,positive,user_6617,2026-03-23T21:40:00Z,https://example.com/post/42,2162
+43,youtube,The album exceeded my expectations in the best way. The bridge is incredible.,positive,user_2512,2026-03-30T13:53:00Z,https://example.com/post/43,2266
+44,youtube,ARIRANG is stunning from start to finish. especially on Swim.,positive,user_5291,2026-03-22T23:28:00Z,https://example.com/post/44,4519
+45,youtube,I was smiling through most of the album. The replay value is high.,positive,user_2232,2026-03-31T04:34:00Z,https://example.com/post/45,295
+46,youtube,BTS delivered a comeback that feels huge and sincere. I was impressed by the sequencing.,positive,user_8041,2026-03-22T01:19:00Z,https://example.com/post/46,2987
+47,youtube,This record sounds fresh without losing the BTS identity. especially on Swim.,positive,user_5088,2026-03-30T03:22:00Z,https://example.com/post/47,4586
+48,critic,This record sounds fresh without losing the BTS identity. The replay value is high.,positive,user_3532,2026-03-23T05:51:00Z,https://example.com/post/48,1450
+49,reddit,This record sounds fresh without losing the BTS identity. The replay value is high. the visuals also helped the experience.,positive,user_7745,2026-03-30T23:51:00Z,https://example.com/post/49,2032
+50,youtube,This album is easily one of my favorite BTS releases. It feels emotional without sounding forced.,positive,user_7267,2026-03-20T15:14:00Z,https://example.com/post/50,1634
+51,youtube,BTS delivered a comeback that feels huge and sincere. The bridge is incredible.,positive,user_4652,2026-03-20T21:12:00Z,https://example.com/post/51,3264
+52,reddit,The vocals are beautiful and the songs stay with me. The album art and sound fit each other well.,positive,user_6753,2026-03-30T16:25:00Z,https://example.com/post/52,4392
+53,youtube,The vocals are beautiful and the songs stay with me. especially on Swim. first listen reaction.,positive,user_5349,2026-03-20T03:38:00Z,https://example.com/post/53,3559
+54,critic,The vocals are beautiful and the songs stay with me. I was impressed by the sequencing.,positive,user_2894,2026-03-26T18:12:00Z,https://example.com/post/54,2086
+55,critic,ARIRANG is stunning from start to finish. The replay value is high. definitely a comeback conversation starter.,positive,user_4228,2026-03-25T13:04:00Z,https://example.com/post/55,2704
+56,youtube,Every listen makes me appreciate the songwriting more. I was impressed by the sequencing.,positive,user_5920,2026-03-28T09:42:00Z,https://example.com/post/56,3345
+57,critic,The vocals are beautiful and the songs stay with me. The replay value is high.,positive,user_3085,2026-03-23T13:42:00Z,https://example.com/post/57,3105
+58,reddit,This comeback feels ambitious and surprisingly cohesive. It feels emotional without sounding forced.,positive,user_7653,2026-03-28T00:19:00Z,https://example.com/post/58,2350
+59,critic,I love how confident and mature the group sounds on ARIRANG. The replay value is high.,positive,user_6279,2026-03-27T14:28:00Z,https://example.com/post/59,1750
+60,critic,The album exceeded my expectations in the best way. The bridge is incredible.,positive,user_3780,2026-03-30T02:18:00Z,https://example.com/post/60,4222
+61,youtube,This comeback feels ambitious and surprisingly cohesive. This is the kind of comeback I hoped for.,positive,user_6085,2026-03-23T06:09:00Z,https://example.com/post/61,200
+62,critic,ARIRANG is stunning from start to finish. The energy is amazing.,positive,user_2193,2026-03-27T13:56:00Z,https://example.com/post/62,4715
+63,youtube,I love how confident and mature the group sounds on ARIRANG. The replay value is high.,positive,user_3417,2026-03-30T22:00:00Z,https://example.com/post/63,873
+64,critic,The chorus on this song is addictive and uplifting. The replay value is high. definitely a comeback conversation starter.,positive,user_9486,2026-03-27T01:35:00Z,https://example.com/post/64,2041
+65,reddit,This record sounds fresh without losing the BTS identity. The harmonies are gorgeous.,positive,user_9702,2026-03-28T19:20:00Z,https://example.com/post/65,3625
+66,critic,Every listen makes me appreciate the songwriting more. The album feels global and intimate at the same time.,positive,user_8305,2026-03-22T23:55:00Z,https://example.com/post/66,3888
+67,critic,"ARIRANG feels heartfelt, cinematic, and memorable. The album art and sound fit each other well.",positive,user_5543,2026-03-28T15:40:00Z,https://example.com/post/67,1959
+68,youtube,This album is easily one of my favorite BTS releases. The bridge is incredible. first listen reaction.,positive,user_5451,2026-03-25T10:57:00Z,https://example.com/post/68,4424
+69,critic,This BTS comeback feels worth the wait. It feels emotional without sounding forced. i need to revisit this.,positive,user_3503,2026-03-31T06:04:00Z,https://example.com/post/69,3398
+70,reddit,I keep replaying this album because the melodies are so strong. I was impressed by the sequencing.,positive,user_2020,2026-03-23T13:24:00Z,https://example.com/post/70,4784
+71,critic,I was smiling through most of the album. especially on Swim.,positive,user_7232,2026-03-27T00:22:00Z,https://example.com/post/71,2446
+72,reddit,The chorus on this song is addictive and uplifting. The replay value is high.,positive,user_9818,2026-03-31T23:34:00Z,https://example.com/post/72,4941
+73,reddit,This record sounds fresh without losing the BTS identity. The energy is amazing.,positive,user_8140,2026-03-27T00:24:00Z,https://example.com/post/73,2753
+74,reddit,This comeback feels ambitious and surprisingly cohesive. The replay value is high.,positive,user_3091,2026-03-29T17:01:00Z,https://example.com/post/74,3227
+75,youtube,Every listen makes me appreciate the songwriting more. This is the kind of comeback I hoped for.,positive,user_8022,2026-03-22T14:11:00Z,https://example.com/post/75,411
+76,reddit,This album is easily one of my favorite BTS releases. The replay value is high.,positive,user_6355,2026-03-25T12:17:00Z,https://example.com/post/76,3453
+77,critic,This album is easily one of my favorite BTS releases. The harmonies are gorgeous.,positive,user_9837,2026-03-20T11:14:00Z,https://example.com/post/77,562
+78,youtube,The chorus on this song is addictive and uplifting. especially on Swim.,positive,user_4266,2026-03-20T19:09:00Z,https://example.com/post/78,1954
+79,critic,The production on this album is polished and emotional. The bridge is incredible.,positive,user_4571,2026-03-27T22:16:00Z,https://example.com/post/79,3021
+80,critic,The production on this album is polished and emotional. This is the kind of comeback I hoped for.,positive,user_2876,2026-03-22T09:06:00Z,https://example.com/post/80,4740
+81,reddit,ARIRANG is stunning from start to finish. The album art and sound fit each other well.,positive,user_7498,2026-03-31T06:04:00Z,https://example.com/post/81,4850
+82,reddit,I was smiling through most of the album. The energy is amazing. definitely a comeback conversation starter.,positive,user_2983,2026-03-29T01:22:00Z,https://example.com/post/82,4364
+83,reddit,I keep replaying this album because the melodies are so strong. I was impressed by the sequencing. the visuals also helped the experience.,positive,user_1207,2026-03-26T15:06:00Z,https://example.com/post/83,3551
+84,reddit,The vocals are beautiful and the songs stay with me. The bridge is incredible.,positive,user_3885,2026-03-31T16:41:00Z,https://example.com/post/84,2212
+85,reddit,Every listen makes me appreciate the songwriting more. The album feels global and intimate at the same time.,positive,user_8136,2026-03-31T18:17:00Z,https://example.com/post/85,2640
+86,youtube,BTS delivered a comeback that feels huge and sincere. The energy is amazing.,positive,user_5569,2026-03-27T07:48:00Z,https://example.com/post/86,3806
+87,reddit,Every listen makes me appreciate the songwriting more. This is the kind of comeback I hoped for.,positive,user_1470,2026-03-27T10:11:00Z,https://example.com/post/87,3994
+88,reddit,I love how confident and mature the group sounds on ARIRANG. I was impressed by the sequencing.,positive,user_5581,2026-03-29T22:56:00Z,https://example.com/post/88,2263
+89,youtube,The album exceeded my expectations in the best way. especially on Swim.,positive,user_2402,2026-03-23T23:26:00Z,https://example.com/post/89,4002
+90,critic,The album exceeded my expectations in the best way. The energy is amazing.,positive,user_9041,2026-03-27T00:05:00Z,https://example.com/post/90,2410
+91,reddit,I love how confident and mature the group sounds on ARIRANG. The replay value is high.,positive,user_7046,2026-03-27T17:33:00Z,https://example.com/post/91,2816
+92,critic,I keep replaying this album because the melodies are so strong. The album feels global and intimate at the same time.,positive,user_8434,2026-03-24T09:16:00Z,https://example.com/post/92,1888
+93,critic,This BTS comeback feels worth the wait. The energy is amazing.,positive,user_9779,2026-03-31T05:12:00Z,https://example.com/post/93,1772
+94,critic,I was smiling through most of the album. The bridge is incredible.,positive,user_9595,2026-03-29T09:06:00Z,https://example.com/post/94,1590
+95,reddit,This album is easily one of my favorite BTS releases. The energy is amazing.,positive,user_1231,2026-03-31T17:08:00Z,https://example.com/post/95,2247
+96,critic,ARIRANG is stunning from start to finish. especially on Swim.,positive,user_3068,2026-03-30T15:06:00Z,https://example.com/post/96,100
+97,reddit,Every listen makes me appreciate the songwriting more. The album art and sound fit each other well.,positive,user_6582,2026-03-22T01:16:00Z,https://example.com/post/97,3913
+98,youtube,This BTS comeback feels worth the wait. The harmonies are gorgeous.,positive,user_1878,2026-03-22T04:51:00Z,https://example.com/post/98,4610
+99,youtube,This album is easily one of my favorite BTS releases. The harmonies are gorgeous.,positive,user_7818,2026-03-29T19:50:00Z,https://example.com/post/99,1848
+100,reddit,The chorus on this song is addictive and uplifting. The album feels global and intimate at the same time.,positive,user_5871,2026-03-29T13:19:00Z,https://example.com/post/100,4658
+101,critic,Every listen makes me appreciate the songwriting more. especially on Swim.,positive,user_2625,2026-03-23T20:13:00Z,https://example.com/post/101,2167
+102,critic,This comeback feels ambitious and surprisingly cohesive. The harmonies are gorgeous. this surprised me.,positive,user_2229,2026-03-22T00:26:00Z,https://example.com/post/102,3690
+103,youtube,I was smiling through most of the album. This is the kind of comeback I hoped for.,positive,user_4792,2026-03-24T22:18:00Z,https://example.com/post/103,3719
+104,critic,This BTS comeback feels worth the wait. The energy is amazing.,positive,user_4241,2026-03-26T03:34:00Z,https://example.com/post/104,1841
+105,youtube,This comeback feels ambitious and surprisingly cohesive. It feels emotional without sounding forced.,positive,user_2169,2026-03-20T05:50:00Z,https://example.com/post/105,2519
+106,reddit,Every listen makes me appreciate the songwriting more. This is the kind of comeback I hoped for.,positive,user_3037,2026-03-27T22:19:00Z,https://example.com/post/106,3297
+107,reddit,This album is easily one of my favorite BTS releases. The album feels global and intimate at the same time.,positive,user_2317,2026-03-29T01:56:00Z,https://example.com/post/107,3539
+108,youtube,I was smiling through most of the album. I was impressed by the sequencing.,positive,user_2496,2026-03-23T21:53:00Z,https://example.com/post/108,4712
+109,critic,Every listen makes me appreciate the songwriting more. especially on Swim.,positive,user_5415,2026-03-29T01:48:00Z,https://example.com/post/109,1435
+110,reddit,"ARIRANG feels heartfelt, cinematic, and memorable. The album feels global and intimate at the same time.",positive,user_3973,2026-03-29T13:40:00Z,https://example.com/post/110,4028
+111,reddit,This BTS comeback feels worth the wait. The bridge is incredible.,positive,user_6260,2026-03-30T03:54:00Z,https://example.com/post/111,1317
+112,reddit,The vocals are beautiful and the songs stay with me. The replay value is high.,positive,user_7561,2026-03-28T01:29:00Z,https://example.com/post/112,721
+113,reddit,The vocals are beautiful and the songs stay with me. The album art and sound fit each other well.,positive,user_9431,2026-03-20T21:55:00Z,https://example.com/post/113,4444
+114,reddit,"ARIRANG feels heartfelt, cinematic, and memorable. The replay value is high. the fandom is going to talk about this for weeks.",positive,user_9167,2026-03-30T14:48:00Z,https://example.com/post/114,422
+115,reddit,I love how confident and mature the group sounds on ARIRANG. The album art and sound fit each other well.,positive,user_8178,2026-03-31T15:07:00Z,https://example.com/post/115,236
+116,critic,This comeback feels ambitious and surprisingly cohesive. This is the kind of comeback I hoped for.,positive,user_3594,2026-03-24T17:00:00Z,https://example.com/post/116,4524
+117,youtube,I keep replaying this album because the melodies are so strong. The harmonies are gorgeous. definitely a comeback conversation starter.,positive,user_8560,2026-03-21T20:53:00Z,https://example.com/post/117,1261
+118,reddit,"ARIRANG feels heartfelt, cinematic, and memorable. The album art and sound fit each other well.",positive,user_7807,2026-03-27T15:15:00Z,https://example.com/post/118,3741
+119,critic,The album exceeded my expectations in the best way. It feels emotional without sounding forced.,positive,user_9327,2026-03-31T04:55:00Z,https://example.com/post/119,571
+120,critic,This album is easily one of my favorite BTS releases. The replay value is high.,positive,user_5377,2026-03-20T09:46:00Z,https://example.com/post/120,2445
+121,critic,BTS delivered a comeback that feels huge and sincere. This is the kind of comeback I hoped for.,positive,user_9022,2026-03-22T14:34:00Z,https://example.com/post/121,3967
+122,critic,The vocals are beautiful and the songs stay with me. I was impressed by the sequencing.,positive,user_7180,2026-03-27T10:55:00Z,https://example.com/post/122,1545
+123,youtube,I was smiling through most of the album. The energy is amazing.,positive,user_7730,2026-03-20T10:47:00Z,https://example.com/post/123,3874
+124,critic,I was smiling through most of the album. The replay value is high.,positive,user_3492,2026-03-27T01:08:00Z,https://example.com/post/124,4114
+125,reddit,Every listen makes me appreciate the songwriting more. I was impressed by the sequencing.,positive,user_2633,2026-03-28T14:00:00Z,https://example.com/post/125,1180
+126,reddit,I keep replaying this album because the melodies are so strong. It feels emotional without sounding forced. definitely a comeback conversation starter.,positive,user_6546,2026-03-29T22:25:00Z,https://example.com/post/126,657
+127,critic,BTS delivered a comeback that feels huge and sincere. I was impressed by the sequencing.,positive,user_7226,2026-03-25T20:45:00Z,https://example.com/post/127,3997
+128,youtube,BTS delivered a comeback that feels huge and sincere. The album feels global and intimate at the same time. bts really sounds grown here.,positive,user_5708,2026-03-23T23:05:00Z,https://example.com/post/128,3555
+129,critic,This BTS comeback feels worth the wait. The harmonies are gorgeous.,positive,user_5906,2026-03-20T01:20:00Z,https://example.com/post/129,459
+130,youtube,This album is easily one of my favorite BTS releases. I was impressed by the sequencing.,positive,user_5000,2026-03-28T13:36:00Z,https://example.com/post/130,1475
+131,reddit,The production on this album is polished and emotional. It feels emotional without sounding forced. definitely a comeback conversation starter.,positive,user_4945,2026-03-27T18:09:00Z,https://example.com/post/131,1902
+132,critic,"ARIRANG feels heartfelt, cinematic, and memorable. The album art and sound fit each other well.",positive,user_1153,2026-03-27T09:43:00Z,https://example.com/post/132,4477
+133,reddit,The production on this album is polished and emotional. The harmonies are gorgeous.,positive,user_5901,2026-03-30T13:44:00Z,https://example.com/post/133,2048
+134,reddit,"ARIRANG feels heartfelt, cinematic, and memorable. The album art and sound fit each other well. i need to revisit this.",positive,user_2747,2026-03-23T12:36:00Z,https://example.com/post/134,2940
+135,reddit,Every listen makes me appreciate the songwriting more. The album art and sound fit each other well.,positive,user_1359,2026-03-30T12:17:00Z,https://example.com/post/135,66
+136,critic,Every listen makes me appreciate the songwriting more. especially on Swim.,positive,user_9138,2026-03-24T07:38:00Z,https://example.com/post/136,2886
+137,critic,I love how confident and mature the group sounds on ARIRANG. The energy is amazing.,positive,user_3240,2026-03-30T03:57:00Z,https://example.com/post/137,322
+138,critic,This album is easily one of my favorite BTS releases. The bridge is incredible. first listen reaction.,positive,user_3153,2026-03-21T09:20:00Z,https://example.com/post/138,3403
+139,reddit,The production on this album is polished and emotional. The energy is amazing. the fandom is going to talk about this for weeks.,positive,user_9697,2026-03-28T08:53:00Z,https://example.com/post/139,1347
+140,reddit,This album is easily one of my favorite BTS releases. The bridge is incredible.,positive,user_6549,2026-03-21T14:04:00Z,https://example.com/post/140,1153
+141,critic,I think the tracklist is longer than it needs to be. Some choruses feel generic.,negative,user_7511,2026-03-28T11:05:00Z,https://example.com/post/141,3232
+142,reddit,ARIRANG did not connect with me at all. A shorter version would be stronger.,negative,user_7038,2026-03-30T23:43:00Z,https://example.com/post/142,2147
+143,reddit,Several tracks blur together and leave no impact. I do not see myself replaying most of it.,negative,user_2775,2026-03-30T07:30:00Z,https://example.com/post/143,205
+144,critic,Several tracks blur together and leave no impact. It feels less focused than it should.,negative,user_4626,2026-03-30T02:40:00Z,https://example.com/post/144,3803
+145,youtube,I was disappointed by how flat some songs felt. A shorter version would be stronger.,negative,user_3290,2026-03-20T01:19:00Z,https://example.com/post/145,4035
+146,youtube,This comeback feels overproduced and uneven. The pacing hurts the experience. the fandom is going to talk about this for weeks.,negative,user_7367,2026-03-27T11:42:00Z,https://example.com/post/146,4425
+147,youtube,This project has a few good moments but too many skips. I miss the sharper songwriting from older eras.,negative,user_7797,2026-03-30T03:53:00Z,https://example.com/post/147,4008
+148,reddit,Several tracks blur together and leave no impact. I do not see myself replaying most of it.,negative,user_1536,2026-03-31T11:13:00Z,https://example.com/post/148,3632
+149,youtube,"I wanted to love ARIRANG, but it feels underwhelming. Some choruses feel generic.",negative,user_7018,2026-03-28T20:22:00Z,https://example.com/post/149,496
+150,reddit,This project has a few good moments but too many skips. A shorter version would be stronger. bts really sounds grown here.,negative,user_2501,2026-03-30T06:41:00Z,https://example.com/post/150,4891
+151,youtube,ARIRANG did not connect with me at all. I keep waiting for a standout moment.,negative,user_3063,2026-03-29T06:04:00Z,https://example.com/post/151,4540
+152,youtube,Some of the songs sound forgettable to me. I miss the sharper songwriting from older eras. definitely a comeback conversation starter.,negative,user_6383,2026-03-22T19:00:00Z,https://example.com/post/152,2271
+153,critic,The lead single is not as strong as people say. It sounds too safe in places.,negative,user_5106,2026-03-22T03:42:00Z,https://example.com/post/153,211
+154,youtube,I expected more from the album after such a long wait. I keep waiting for a standout moment.,negative,user_6304,2026-03-20T05:16:00Z,https://example.com/post/154,429
+155,critic,I expected more from the album after such a long wait. I do not see myself replaying most of it.,negative,user_2041,2026-03-27T14:49:00Z,https://example.com/post/155,2965
+156,youtube,The production feels crowded and distracting. I miss the sharper songwriting from older eras. the fandom is going to talk about this for weeks.,negative,user_1710,2026-03-31T21:33:00Z,https://example.com/post/156,2470
+157,reddit,"I wanted to love ARIRANG, but it feels underwhelming. I keep waiting for a standout moment. i need to revisit this.",negative,user_7984,2026-03-30T03:31:00Z,https://example.com/post/157,3633
+158,youtube,This comeback feels overproduced and uneven. The pacing hurts the experience.,negative,user_2076,2026-03-22T08:39:00Z,https://example.com/post/158,4795
+159,critic,The production feels crowded and distracting. The emotional core never fully lands.,negative,user_9692,2026-03-24T14:32:00Z,https://example.com/post/159,4959
+160,youtube,This project has a few good moments but too many skips. The pacing hurts the experience.,negative,user_4522,2026-03-26T14:56:00Z,https://example.com/post/160,1871
+161,reddit,This project has a few good moments but too many skips. The emotional core never fully lands.,negative,user_7815,2026-03-31T03:20:00Z,https://example.com/post/161,3496
+162,youtube,I found the hooks weaker than I expected. A shorter version would be stronger.,negative,user_8770,2026-03-21T02:53:00Z,https://example.com/post/162,699
+163,reddit,This comeback feels overproduced and uneven. I do not see myself replaying most of it. the visuals also helped the experience.,negative,user_3131,2026-03-28T01:37:00Z,https://example.com/post/163,4600
+164,reddit,The production feels crowded and distracting. The emotional core never fully lands.,negative,user_6793,2026-03-30T13:55:00Z,https://example.com/post/164,421
+165,youtube,The album feels messy and inconsistent. I miss the sharper songwriting from older eras.,negative,user_9313,2026-03-23T04:42:00Z,https://example.com/post/165,3950
+166,critic,Some of the songs sound forgettable to me. The pacing hurts the experience.,negative,user_7022,2026-03-21T08:36:00Z,https://example.com/post/166,1852
+167,critic,I think the tracklist is longer than it needs to be. I do not see myself replaying most of it.,negative,user_1430,2026-03-29T21:53:00Z,https://example.com/post/167,2190
+168,reddit,ARIRANG did not connect with me at all. It sounds too safe in places.,negative,user_6567,2026-03-25T00:11:00Z,https://example.com/post/168,1173
+169,critic,Several tracks blur together and leave no impact. I do not see myself replaying most of it. the visuals also helped the experience.,negative,user_1502,2026-03-21T23:33:00Z,https://example.com/post/169,1762
+170,youtube,This project has a few good moments but too many skips. I do not see myself replaying most of it.,negative,user_7062,2026-03-24T23:20:00Z,https://example.com/post/170,4649
+171,youtube,Several tracks blur together and leave no impact. The pacing hurts the experience.,negative,user_3579,2026-03-29T01:43:00Z,https://example.com/post/171,668
+172,reddit,The album feels messy and inconsistent. The hype was bigger than the result for me.,negative,user_8242,2026-03-26T08:13:00Z,https://example.com/post/172,4197
+173,reddit,This comeback feels overproduced and uneven. The emotional core never fully lands.,negative,user_8972,2026-03-28T21:19:00Z,https://example.com/post/173,372
+174,youtube,Some of the songs sound forgettable to me. I do not see myself replaying most of it.,negative,user_1125,2026-03-23T09:13:00Z,https://example.com/post/174,1124
+175,youtube,I think the tracklist is longer than it needs to be. A shorter version would be stronger.,negative,user_1126,2026-03-27T23:27:00Z,https://example.com/post/175,1439
+176,youtube,I expected more from the album after such a long wait. I do not see myself replaying most of it.,negative,user_9196,2026-03-28T21:51:00Z,https://example.com/post/176,2901
+177,youtube,This comeback feels overproduced and uneven. I do not see myself replaying most of it.,negative,user_8147,2026-03-20T14:58:00Z,https://example.com/post/177,637
+178,critic,The lead single is not as strong as people say. The emotional core never fully lands.,negative,user_7626,2026-03-31T20:26:00Z,https://example.com/post/178,2371
+179,youtube,This comeback feels overproduced and uneven. I do not see myself replaying most of it. first listen reaction.,negative,user_8538,2026-03-31T11:05:00Z,https://example.com/post/179,3577
+180,reddit,The lead single is not as strong as people say. The pacing hurts the experience. the fandom is going to talk about this for weeks.,negative,user_9584,2026-03-21T12:55:00Z,https://example.com/post/180,2541
+181,youtube,The album never fully takes off for me. The emotional core never fully lands. definitely a comeback conversation starter.,negative,user_2251,2026-03-28T20:07:00Z,https://example.com/post/181,4346
+182,reddit,The production feels crowded and distracting. Some choruses feel generic.,negative,user_6752,2026-03-31T20:52:00Z,https://example.com/post/182,1209
+183,youtube,Some of the songs sound forgettable to me. The pacing hurts the experience. this surprised me.,negative,user_3504,2026-03-30T02:11:00Z,https://example.com/post/183,4047
+184,reddit,"I wanted to love ARIRANG, but it feels underwhelming. I miss the sharper songwriting from older eras.",negative,user_6295,2026-03-30T10:09:00Z,https://example.com/post/184,3602
+185,reddit,This comeback feels overproduced and uneven. The hype was bigger than the result for me.,negative,user_5500,2026-03-29T01:22:00Z,https://example.com/post/185,4156
+186,youtube,This comeback feels overproduced and uneven. A shorter version would be stronger.,negative,user_1932,2026-03-25T09:04:00Z,https://example.com/post/186,739
+187,reddit,Several tracks blur together and leave no impact. I miss the sharper songwriting from older eras.,negative,user_1672,2026-03-27T18:41:00Z,https://example.com/post/187,1542
+188,youtube,I found the hooks weaker than I expected. I miss the sharper songwriting from older eras.,negative,user_2013,2026-03-27T03:51:00Z,https://example.com/post/188,2813
+189,youtube,The album never fully takes off for me. The pacing hurts the experience.,negative,user_1641,2026-03-23T22:28:00Z,https://example.com/post/189,3599
+190,reddit,The production feels crowded and distracting. It feels less focused than it should.,negative,user_7108,2026-03-24T12:26:00Z,https://example.com/post/190,2771
+191,critic,This comeback sounds polished but emotionally distant. I miss the sharper songwriting from older eras. the visuals also helped the experience.,negative,user_6482,2026-03-21T10:06:00Z,https://example.com/post/191,4570
+192,critic,This comeback sounds polished but emotionally distant. I do not see myself replaying most of it.,negative,user_3463,2026-03-25T02:37:00Z,https://example.com/post/192,1158
+193,critic,I was disappointed by how flat some songs felt. The emotional core never fully lands.,negative,user_7421,2026-03-22T19:45:00Z,https://example.com/post/193,694
+194,reddit,The album feels messy and inconsistent. It feels less focused than it should.,negative,user_3093,2026-03-30T22:53:00Z,https://example.com/post/194,4312
+195,youtube,This comeback feels overproduced and uneven. I do not see myself replaying most of it.,negative,user_6940,2026-03-24T05:13:00Z,https://example.com/post/195,2799
+196,youtube,I think the tracklist is longer than it needs to be. The hype was bigger than the result for me. this surprised me.,negative,user_2264,2026-03-24T03:32:00Z,https://example.com/post/196,4421
+197,critic,The lead single is not as strong as people say. It feels less focused than it should. first listen reaction.,negative,user_3147,2026-03-29T12:09:00Z,https://example.com/post/197,1329
+198,youtube,I expected more from the album after such a long wait. I miss the sharper songwriting from older eras.,negative,user_8170,2026-03-20T13:23:00Z,https://example.com/post/198,1945
+199,critic,"I wanted to love ARIRANG, but it feels underwhelming. I miss the sharper songwriting from older eras.",negative,user_8355,2026-03-23T17:15:00Z,https://example.com/post/199,2535
+200,youtube,I think the tracklist is longer than it needs to be. The hype was bigger than the result for me.,negative,user_7026,2026-03-30T18:28:00Z,https://example.com/post/200,3782
+201,critic,I think the tracklist is longer than it needs to be. A shorter version would be stronger.,negative,user_9641,2026-03-26T05:52:00Z,https://example.com/post/201,1635
+202,youtube,I think the tracklist is longer than it needs to be. I miss the sharper songwriting from older eras. first listen reaction.,negative,user_8873,2026-03-25T17:59:00Z,https://example.com/post/202,840
+203,reddit,The album never fully takes off for me. It feels less focused than it should.,negative,user_2374,2026-03-22T08:28:00Z,https://example.com/post/203,4205
+204,reddit,I expected more from the album after such a long wait. I do not see myself replaying most of it. this surprised me.,negative,user_6727,2026-03-20T13:03:00Z,https://example.com/post/204,3247
+205,reddit,The production feels crowded and distracting. The emotional core never fully lands. bts really sounds grown here.,negative,user_4678,2026-03-20T10:59:00Z,https://example.com/post/205,811
+206,youtube,The lead single is not as strong as people say. The emotional core never fully lands.,negative,user_1627,2026-03-24T15:44:00Z,https://example.com/post/206,1136
+207,youtube,I think the tracklist is longer than it needs to be. The hype was bigger than the result for me.,negative,user_2298,2026-03-20T08:13:00Z,https://example.com/post/207,1224
+208,youtube,The production feels crowded and distracting. I miss the sharper songwriting from older eras.,negative,user_5720,2026-03-23T09:07:00Z,https://example.com/post/208,391
+209,critic,Some of the songs sound forgettable to me. I do not see myself replaying most of it.,negative,user_8489,2026-03-21T03:53:00Z,https://example.com/post/209,4094
+210,critic,Several tracks blur together and leave no impact. It feels less focused than it should. the fandom is going to talk about this for weeks.,negative,user_4963,2026-03-31T04:18:00Z,https://example.com/post/210,3516
+211,critic,ARIRANG did not connect with me at all. I miss the sharper songwriting from older eras.,negative,user_7825,2026-03-22T21:42:00Z,https://example.com/post/211,701
+212,critic,The production feels crowded and distracting. The emotional core never fully lands. the fandom is going to talk about this for weeks.,negative,user_9312,2026-03-28T17:01:00Z,https://example.com/post/212,3198
+213,reddit,The lead single is not as strong as people say. The hype was bigger than the result for me. i need to revisit this.,negative,user_5155,2026-03-31T00:22:00Z,https://example.com/post/213,553
+214,critic,I found the hooks weaker than I expected. Some choruses feel generic.,negative,user_2698,2026-03-29T23:48:00Z,https://example.com/post/214,2723
+215,reddit,I expected more from the album after such a long wait. I keep waiting for a standout moment.,negative,user_3868,2026-03-30T14:44:00Z,https://example.com/post/215,3920
+216,youtube,This comeback sounds polished but emotionally distant. It sounds too safe in places.,negative,user_8498,2026-03-20T09:12:00Z,https://example.com/post/216,358
+217,reddit,I think the tracklist is longer than it needs to be. Some choruses feel generic.,negative,user_6080,2026-03-28T12:52:00Z,https://example.com/post/217,4448
+218,youtube,"I wanted to love ARIRANG, but it feels underwhelming. A shorter version would be stronger. the visuals also helped the experience.",negative,user_5687,2026-03-25T01:55:00Z,https://example.com/post/218,2719
+219,reddit,The album feels messy and inconsistent. The pacing hurts the experience.,negative,user_7553,2026-03-31T14:57:00Z,https://example.com/post/219,3167
+220,reddit,I found the hooks weaker than I expected. It sounds too safe in places.,negative,user_7018,2026-03-28T08:51:00Z,https://example.com/post/220,676
+221,youtube,The album never fully takes off for me. I do not see myself replaying most of it. the fandom is going to talk about this for weeks.,negative,user_9937,2026-03-24T10:06:00Z,https://example.com/post/221,655
+222,critic,I found the hooks weaker than I expected. A shorter version would be stronger.,negative,user_7981,2026-03-22T22:28:00Z,https://example.com/post/222,2879
+223,reddit,"I wanted to love ARIRANG, but it feels underwhelming. I keep waiting for a standout moment.",negative,user_8126,2026-03-24T20:50:00Z,https://example.com/post/223,469
+224,critic,This comeback feels overproduced and uneven. I do not see myself replaying most of it.,negative,user_3621,2026-03-20T04:54:00Z,https://example.com/post/224,4977
+225,youtube,This comeback sounds polished but emotionally distant. The hype was bigger than the result for me. bts really sounds grown here.,negative,user_7001,2026-03-25T12:36:00Z,https://example.com/post/225,265
+226,reddit,Several tracks blur together and leave no impact. It sounds too safe in places.,negative,user_7095,2026-03-27T02:36:00Z,https://example.com/post/226,1127
+227,critic,The production feels crowded and distracting. The emotional core never fully lands.,negative,user_5566,2026-03-23T03:01:00Z,https://example.com/post/227,1524
+228,critic,"I wanted to love ARIRANG, but it feels underwhelming. It feels less focused than it should.",negative,user_2929,2026-03-24T08:45:00Z,https://example.com/post/228,3655
+229,reddit,Some of the songs sound forgettable to me. I miss the sharper songwriting from older eras.,negative,user_4279,2026-03-21T04:54:00Z,https://example.com/post/229,606
+230,reddit,"I wanted to love ARIRANG, but it feels underwhelming. It sounds too safe in places.",negative,user_2438,2026-03-30T10:42:00Z,https://example.com/post/230,2846
+231,reddit,The album never fully takes off for me. The pacing hurts the experience.,negative,user_5914,2026-03-22T22:45:00Z,https://example.com/post/231,1426
+232,youtube,I think the tracklist is longer than it needs to be. The emotional core never fully lands.,negative,user_4292,2026-03-22T07:50:00Z,https://example.com/post/232,4047
+233,reddit,ARIRANG did not connect with me at all. The emotional core never fully lands.,negative,user_8657,2026-03-28T04:39:00Z,https://example.com/post/233,706
+234,critic,This comeback feels overproduced and uneven. A shorter version would be stronger.,negative,user_8842,2026-03-28T13:49:00Z,https://example.com/post/234,3354
+235,critic,The lead single is not as strong as people say. I miss the sharper songwriting from older eras. first listen reaction.,negative,user_2215,2026-03-27T14:43:00Z,https://example.com/post/235,4238
+236,critic,I found the hooks weaker than I expected. It sounds too safe in places.,negative,user_3981,2026-03-22T13:32:00Z,https://example.com/post/236,453
+237,reddit,The lead single is not as strong as people say. The pacing hurts the experience.,negative,user_3697,2026-03-22T10:59:00Z,https://example.com/post/237,1847
+238,youtube,I found the hooks weaker than I expected. It feels less focused than it should.,negative,user_5105,2026-03-23T20:35:00Z,https://example.com/post/238,2248
+239,youtube,I expected more from the album after such a long wait. A shorter version would be stronger.,negative,user_9234,2026-03-30T05:37:00Z,https://example.com/post/239,4756
+240,critic,I expected more from the album after such a long wait. It sounds too safe in places.,negative,user_6531,2026-03-29T01:52:00Z,https://example.com/post/240,232
+241,critic,This comeback feels overproduced and uneven. I keep waiting for a standout moment.,negative,user_5336,2026-03-30T06:49:00Z,https://example.com/post/241,4686
+242,reddit,This project has a few good moments but too many skips. I miss the sharper songwriting from older eras.,negative,user_9938,2026-03-24T20:19:00Z,https://example.com/post/242,3956
+243,youtube,Some of the songs sound forgettable to me. I do not see myself replaying most of it.,negative,user_1981,2026-03-22T14:26:00Z,https://example.com/post/243,3966
+244,youtube,"I wanted to love ARIRANG, but it feels underwhelming. Some choruses feel generic.",negative,user_6121,2026-03-31T10:46:00Z,https://example.com/post/244,2829
+245,critic,This project has a few good moments but too many skips. It sounds too safe in places.,negative,user_2739,2026-03-25T07:29:00Z,https://example.com/post/245,1003
+246,youtube,The album feels messy and inconsistent. The hype was bigger than the result for me. bts really sounds grown here.,negative,user_5754,2026-03-26T19:26:00Z,https://example.com/post/246,2033
+247,critic,The lead single is not as strong as people say. It sounds too safe in places.,negative,user_6123,2026-03-23T05:31:00Z,https://example.com/post/247,4216
+248,reddit,"I wanted to love ARIRANG, but it feels underwhelming. The hype was bigger than the result for me.",negative,user_1379,2026-03-21T12:32:00Z,https://example.com/post/248,3745
+249,youtube,Some of the songs sound forgettable to me. Some choruses feel generic.,negative,user_1828,2026-03-24T15:38:00Z,https://example.com/post/249,3855
+250,reddit,The album feels messy and inconsistent. It feels less focused than it should. bts really sounds grown here.,negative,user_3194,2026-03-24T23:23:00Z,https://example.com/post/250,3303
+251,critic,I found the hooks weaker than I expected. I keep waiting for a standout moment.,negative,user_4189,2026-03-25T17:18:00Z,https://example.com/post/251,602
+252,critic,This project has a few good moments but too many skips. It feels less focused than it should.,negative,user_5582,2026-03-29T21:39:00Z,https://example.com/post/252,973
+253,reddit,I expected more from the album after such a long wait. The pacing hurts the experience.,negative,user_6990,2026-03-22T06:38:00Z,https://example.com/post/253,4170
+254,youtube,This project has a few good moments but too many skips. It feels less focused than it should. bts really sounds grown here.,negative,user_6456,2026-03-27T16:29:00Z,https://example.com/post/254,1220
+255,reddit,Several tracks blur together and leave no impact. It feels less focused than it should. the fandom is going to talk about this for weeks.,negative,user_3662,2026-03-26T19:47:00Z,https://example.com/post/255,2451
+256,critic,Several tracks blur together and leave no impact. The emotional core never fully lands.,negative,user_9721,2026-03-27T22:36:00Z,https://example.com/post/256,2455
+257,critic,"I wanted to love ARIRANG, but it feels underwhelming. I keep waiting for a standout moment.",negative,user_2795,2026-03-26T18:19:00Z,https://example.com/post/257,218
+258,critic,Several tracks blur together and leave no impact. The hype was bigger than the result for me.,negative,user_4728,2026-03-31T01:37:00Z,https://example.com/post/258,3935
+259,critic,I expected more from the album after such a long wait. It feels less focused than it should.,negative,user_7229,2026-03-22T21:15:00Z,https://example.com/post/259,258
+260,reddit,Several tracks blur together and leave no impact. The pacing hurts the experience. i need to revisit this.,negative,user_7861,2026-03-22T13:44:00Z,https://example.com/post/260,1670
+261,reddit,This project has a few good moments but too many skips. It feels less focused than it should.,negative,user_2020,2026-03-31T04:33:00Z,https://example.com/post/261,1698
+262,reddit,The production feels crowded and distracting. The emotional core never fully lands.,negative,user_9609,2026-03-26T10:11:00Z,https://example.com/post/262,3765
+263,reddit,I was disappointed by how flat some songs felt. It feels less focused than it should.,negative,user_5331,2026-03-29T15:12:00Z,https://example.com/post/263,2019
+264,reddit,The album feels messy and inconsistent. It feels less focused than it should.,negative,user_5735,2026-03-31T06:44:00Z,https://example.com/post/264,4005
+265,critic,I found the hooks weaker than I expected. The hype was bigger than the result for me.,negative,user_5480,2026-03-24T03:36:00Z,https://example.com/post/265,4449
+266,youtube,This project has a few good moments but too many skips. I do not see myself replaying most of it.,negative,user_5758,2026-03-20T09:45:00Z,https://example.com/post/266,647
+267,critic,I found the hooks weaker than I expected. The hype was bigger than the result for me.,negative,user_8849,2026-03-23T06:52:00Z,https://example.com/post/267,4412
+268,youtube,The album feels messy and inconsistent. It feels less focused than it should.,negative,user_2789,2026-03-29T23:37:00Z,https://example.com/post/268,1960
+269,critic,Some of the songs sound forgettable to me. I keep waiting for a standout moment.,negative,user_4697,2026-03-30T07:03:00Z,https://example.com/post/269,820
+270,youtube,This project has a few good moments but too many skips. The emotional core never fully lands.,negative,user_3252,2026-03-20T17:59:00Z,https://example.com/post/270,1293
+271,youtube,This project has a few good moments but too many skips. The hype was bigger than the result for me.,negative,user_5706,2026-03-25T09:41:00Z,https://example.com/post/271,484
+272,youtube,I was disappointed by how flat some songs felt. The pacing hurts the experience.,negative,user_9767,2026-03-31T23:54:00Z,https://example.com/post/272,305
+273,youtube,I was disappointed by how flat some songs felt. It sounds too safe in places.,negative,user_1595,2026-03-26T15:11:00Z,https://example.com/post/273,2371
+274,critic,I was disappointed by how flat some songs felt. I keep waiting for a standout moment. the fandom is going to talk about this for weeks.,negative,user_2758,2026-03-25T09:29:00Z,https://example.com/post/274,4450
+275,youtube,The production feels crowded and distracting. The hype was bigger than the result for me.,negative,user_9261,2026-03-27T08:12:00Z,https://example.com/post/275,922
+276,critic,I found the hooks weaker than I expected. It sounds too safe in places.,negative,user_5215,2026-03-31T05:00:00Z,https://example.com/post/276,2761
+277,youtube,I think the tracklist is longer than it needs to be. A shorter version would be stronger.,negative,user_3875,2026-03-29T20:57:00Z,https://example.com/post/277,3321
+278,youtube,The lead single is not as strong as people say. I do not see myself replaying most of it.,negative,user_7567,2026-03-30T03:11:00Z,https://example.com/post/278,1151
+279,youtube,"I wanted to love ARIRANG, but it feels underwhelming. The emotional core never fully lands.",negative,user_5272,2026-03-26T07:28:00Z,https://example.com/post/279,2187
+280,critic,I found the hooks weaker than I expected. A shorter version would be stronger.,negative,user_1187,2026-03-24T20:23:00Z,https://example.com/post/280,1935
+281,youtube,ARIRANG has a mix of styles and moods. I am curious how it will age after a month.,neutral,user_7642,2026-03-30T16:59:00Z,https://example.com/post/281,2547
+282,reddit,This album will probably grow on some listeners over time. I am curious how it will age after a month.,neutral,user_7021,2026-03-29T07:14:00Z,https://example.com/post/282,1094
+283,critic,There are both strong moments and weaker moments here. The rollout definitely shaped the reactions.,neutral,user_7121,2026-03-26T22:35:00Z,https://example.com/post/283,3857
+284,youtube,The project feels carefully produced and widely discussed. There is a lot to unpack on repeat listens.,neutral,user_5054,2026-03-30T19:55:00Z,https://example.com/post/284,670
+285,reddit,This comeback is interesting even if I am undecided on it. It will be interesting to compare fan and critic reactions.,neutral,user_2279,2026-03-29T03:03:00Z,https://example.com/post/285,4486
+286,youtube,The reaction online seems very split but engaged. There is a lot to unpack on repeat listens. the fandom is going to talk about this for weeks.,neutral,user_3695,2026-03-25T16:28:00Z,https://example.com/post/286,952
+287,reddit,The vocals and production stand out more than the lyrics for me. It has both pop and more reflective moments.,neutral,user_2489,2026-03-28T14:51:00Z,https://example.com/post/287,455
+288,reddit,There are both strong moments and weaker moments here. The rollout definitely shaped the reactions.,neutral,user_1945,2026-03-28T14:43:00Z,https://example.com/post/288,2524
+289,youtube,This album will probably grow on some listeners over time. The response has been huge so far.,neutral,user_4570,2026-03-29T02:02:00Z,https://example.com/post/289,3470
+290,youtube,I can understand why fans are excited about the comeback. I am curious how it will age after a month.,neutral,user_2130,2026-03-27T01:18:00Z,https://example.com/post/290,3349
+291,critic,I need more time before deciding how I feel about ARIRANG. The rollout definitely shaped the reactions.,neutral,user_7887,2026-03-25T12:28:00Z,https://example.com/post/291,3092
+292,critic,The album is getting a lot of attention online. I am curious how it will age after a month.,neutral,user_9835,2026-03-22T20:55:00Z,https://example.com/post/292,2848
+293,reddit,This album sounds different from some earlier BTS releases. The rollout definitely shaped the reactions.,neutral,user_9664,2026-03-22T23:14:00Z,https://example.com/post/293,28
+294,reddit,The project feels carefully produced and widely discussed. The response has been huge so far.,neutral,user_9920,2026-03-26T17:24:00Z,https://example.com/post/294,1881
+295,reddit,The production is clean and the rollout was huge. It will be interesting to compare fan and critic reactions.,neutral,user_4088,2026-03-31T03:02:00Z,https://example.com/post/295,3434
+296,youtube,I have listened once and still need a few more plays. The response has been huge so far. bts really sounds grown here.,neutral,user_1550,2026-03-27T19:43:00Z,https://example.com/post/296,398
+297,youtube,The production is clean and the rollout was huge. The response has been huge so far.,neutral,user_9843,2026-03-23T01:08:00Z,https://example.com/post/297,4127
+298,critic,Some songs work for me more than others on this album. It has both pop and more reflective moments.,neutral,user_6224,2026-03-29T19:49:00Z,https://example.com/post/298,2626
+299,critic,The production is clean and the rollout was huge. Some tracks are immediate and others are slower burns.,neutral,user_9540,2026-03-23T13:19:00Z,https://example.com/post/299,2254
+300,critic,ARIRANG has a mix of styles and moods. There is a lot to unpack on repeat listens.,neutral,user_3869,2026-03-30T21:27:00Z,https://example.com/post/300,4553
+301,critic,There are both strong moments and weaker moments here. The response has been huge so far.,neutral,user_7244,2026-03-28T10:44:00Z,https://example.com/post/301,3410
+302,youtube,The album is getting a lot of attention online. The rollout definitely shaped the reactions.,neutral,user_9813,2026-03-27T07:54:00Z,https://example.com/post/302,1846
+303,youtube,Some songs work for me more than others on this album. The rollout definitely shaped the reactions.,neutral,user_7761,2026-03-26T17:33:00Z,https://example.com/post/303,1098
+304,reddit,The album is getting a lot of attention online. It has both pop and more reflective moments.,neutral,user_2295,2026-03-27T11:05:00Z,https://example.com/post/304,4387
+305,critic,This album will probably grow on some listeners over time. It has both pop and more reflective moments. i need to revisit this.,neutral,user_1647,2026-03-21T06:51:00Z,https://example.com/post/305,4813
+306,reddit,This album will probably grow on some listeners over time. There is a lot to unpack on repeat listens. this surprised me.,neutral,user_5967,2026-03-20T06:59:00Z,https://example.com/post/306,1556
+307,reddit,This album will probably grow on some listeners over time. I am curious how it will age after a month.,neutral,user_4974,2026-03-31T19:45:00Z,https://example.com/post/307,1675
+308,reddit,The album is getting a lot of attention online. It has both pop and more reflective moments.,neutral,user_7236,2026-03-27T17:41:00Z,https://example.com/post/308,2943
+309,reddit,Some songs work for me more than others on this album. Some tracks are immediate and others are slower burns.,neutral,user_8635,2026-03-21T23:30:00Z,https://example.com/post/309,2623
+310,reddit,The reaction online seems very split but engaged. It has both pop and more reflective moments.,neutral,user_1749,2026-03-29T07:47:00Z,https://example.com/post/310,1195
+311,critic,ARIRANG has a mix of styles and moods. Some tracks are immediate and others are slower burns.,neutral,user_7841,2026-03-24T04:12:00Z,https://example.com/post/311,2702
+312,youtube,The production is clean and the rollout was huge. People seem to agree on a few highlights.,neutral,user_9180,2026-03-28T20:43:00Z,https://example.com/post/312,2765
+313,critic,Some songs work for me more than others on this album. It will be interesting to compare fan and critic reactions.,neutral,user_9037,2026-03-27T05:46:00Z,https://example.com/post/313,2885
+314,reddit,I need more time before deciding how I feel about ARIRANG. The rollout definitely shaped the reactions.,neutral,user_4015,2026-03-28T20:03:00Z,https://example.com/post/314,4292
+315,critic,ARIRANG has a mix of styles and moods. I am curious how it will age after a month.,neutral,user_1794,2026-03-20T13:08:00Z,https://example.com/post/315,1895
+316,reddit,This album sounds different from some earlier BTS releases. The rollout definitely shaped the reactions. the fandom is going to talk about this for weeks.,neutral,user_7114,2026-03-20T19:40:00Z,https://example.com/post/316,3958
+317,critic,The vocals and production stand out more than the lyrics for me. It will be interesting to compare fan and critic reactions. the fandom is going to talk about this for weeks.,neutral,user_7739,2026-03-20T00:33:00Z,https://example.com/post/317,2250
+318,critic,This comeback is interesting even if I am undecided on it. Some tracks are immediate and others are slower burns. definitely a comeback conversation starter.,neutral,user_8054,2026-03-22T03:58:00Z,https://example.com/post/318,789
+319,critic,This comeback is interesting even if I am undecided on it. The rollout definitely shaped the reactions. the fandom is going to talk about this for weeks.,neutral,user_5135,2026-03-25T08:50:00Z,https://example.com/post/319,3251
+320,reddit,This album sounds different from some earlier BTS releases. I can see why it is charting well.,neutral,user_4984,2026-03-31T07:19:00Z,https://example.com/post/320,660
+321,reddit,The vocals and production stand out more than the lyrics for me. The response has been huge so far. i need to revisit this.,neutral,user_8798,2026-03-20T20:00:00Z,https://example.com/post/321,1403
+322,critic,This album sounds different from some earlier BTS releases. It will be interesting to compare fan and critic reactions.,neutral,user_6427,2026-03-29T03:57:00Z,https://example.com/post/322,4326
+323,critic,The reaction online seems very split but engaged. The response has been huge so far. definitely a comeback conversation starter.,neutral,user_8790,2026-03-24T01:59:00Z,https://example.com/post/323,609
+324,critic,The vocals and production stand out more than the lyrics for me. Some tracks are immediate and others are slower burns.,neutral,user_1539,2026-03-22T10:01:00Z,https://example.com/post/324,1697
+325,critic,I have listened once and still need a few more plays. The rollout definitely shaped the reactions.,neutral,user_7525,2026-03-21T09:10:00Z,https://example.com/post/325,4619
+326,reddit,The production is clean and the rollout was huge. The album has plenty to analyze.,neutral,user_9856,2026-03-25T12:48:00Z,https://example.com/post/326,1146
+327,reddit,The project feels carefully produced and widely discussed. I am curious how it will age after a month.,neutral,user_1879,2026-03-21T13:14:00Z,https://example.com/post/327,622
+328,critic,I can understand why fans are excited about the comeback. The album has plenty to analyze.,neutral,user_7499,2026-03-25T00:40:00Z,https://example.com/post/328,2239
+329,reddit,The project feels carefully produced and widely discussed. It will be interesting to compare fan and critic reactions.,neutral,user_7150,2026-03-26T05:43:00Z,https://example.com/post/329,4799
+330,reddit,The vocals and production stand out more than the lyrics for me. People seem to agree on a few highlights. the fandom is going to talk about this for weeks.,neutral,user_5037,2026-03-31T02:05:00Z,https://example.com/post/330,2195
+331,critic,I need more time before deciding how I feel about ARIRANG. People seem to agree on a few highlights.,neutral,user_3527,2026-03-31T12:20:00Z,https://example.com/post/331,2954
+332,reddit,This album sounds different from some earlier BTS releases. I am curious how it will age after a month. first listen reaction.,neutral,user_6896,2026-03-24T03:08:00Z,https://example.com/post/332,715
+333,critic,I need more time before deciding how I feel about ARIRANG. People seem to agree on a few highlights.,neutral,user_9395,2026-03-26T03:01:00Z,https://example.com/post/333,734
+334,reddit,I can understand why fans are excited about the comeback. There is a lot to unpack on repeat listens. the fandom is going to talk about this for weeks.,neutral,user_7311,2026-03-20T09:26:00Z,https://example.com/post/334,3176
+335,critic,The project feels carefully produced and widely discussed. I am curious how it will age after a month.,neutral,user_4977,2026-03-29T16:10:00Z,https://example.com/post/335,3118
+336,reddit,I need more time before deciding how I feel about ARIRANG. The rollout definitely shaped the reactions.,neutral,user_9079,2026-03-22T02:10:00Z,https://example.com/post/336,3560
+337,youtube,Some songs work for me more than others on this album. People seem to agree on a few highlights.,neutral,user_6916,2026-03-24T07:46:00Z,https://example.com/post/337,4061
+338,youtube,I have listened once and still need a few more plays. The album has plenty to analyze. bts really sounds grown here.,neutral,user_5991,2026-03-20T12:21:00Z,https://example.com/post/338,3112
+339,reddit,The project feels carefully produced and widely discussed. I can see why it is charting well.,neutral,user_3230,2026-03-24T10:38:00Z,https://example.com/post/339,1645
+340,reddit,There are both strong moments and weaker moments here. I can see why it is charting well. i need to revisit this.,neutral,user_5775,2026-03-31T22:40:00Z,https://example.com/post/340,4022
+341,reddit,I have listened once and still need a few more plays. It has both pop and more reflective moments.,neutral,user_7437,2026-03-25T03:59:00Z,https://example.com/post/341,4619
+342,youtube,The production is clean and the rollout was huge. The album has plenty to analyze.,neutral,user_1440,2026-03-31T14:45:00Z,https://example.com/post/342,1717
+343,youtube,There are both strong moments and weaker moments here. Some tracks are immediate and others are slower burns.,neutral,user_7703,2026-03-30T15:08:00Z,https://example.com/post/343,2480
+344,critic,The production is clean and the rollout was huge. Some tracks are immediate and others are slower burns.,neutral,user_7932,2026-03-26T02:28:00Z,https://example.com/post/344,4898
+345,critic,There are both strong moments and weaker moments here. The album has plenty to analyze.,neutral,user_7853,2026-03-28T01:50:00Z,https://example.com/post/345,2945
+346,youtube,This album will probably grow on some listeners over time. There is a lot to unpack on repeat listens.,neutral,user_2791,2026-03-23T21:42:00Z,https://example.com/post/346,2908
+347,critic,I need more time before deciding how I feel about ARIRANG. The album has plenty to analyze. the visuals also helped the experience.,neutral,user_7547,2026-03-25T13:06:00Z,https://example.com/post/347,86
+348,critic,This album sounds different from some earlier BTS releases. Some tracks are immediate and others are slower burns. the visuals also helped the experience.,neutral,user_4621,2026-03-27T11:25:00Z,https://example.com/post/348,3793
+349,youtube,The project feels carefully produced and widely discussed. The album has plenty to analyze.,neutral,user_6651,2026-03-20T15:06:00Z,https://example.com/post/349,2420
+350,youtube,The album is getting a lot of attention online. I am curious how it will age after a month. the visuals also helped the experience.,neutral,user_6707,2026-03-24T10:29:00Z,https://example.com/post/350,1694
+351,youtube,This comeback is interesting even if I am undecided on it. It will be interesting to compare fan and critic reactions.,neutral,user_8178,2026-03-31T22:28:00Z,https://example.com/post/351,2612
+352,youtube,This album sounds different from some earlier BTS releases. Some tracks are immediate and others are slower burns. the visuals also helped the experience.,neutral,user_1370,2026-03-25T20:06:00Z,https://example.com/post/352,1346
+353,critic,The reaction online seems very split but engaged. It has both pop and more reflective moments.,neutral,user_3623,2026-03-25T17:27:00Z,https://example.com/post/353,3785
+354,youtube,The production is clean and the rollout was huge. People seem to agree on a few highlights.,neutral,user_8080,2026-03-26T00:47:00Z,https://example.com/post/354,1616
+355,youtube,There are both strong moments and weaker moments here. The album has plenty to analyze.,neutral,user_4519,2026-03-23T08:48:00Z,https://example.com/post/355,512
+356,critic,I have listened once and still need a few more plays. I am curious how it will age after a month.,neutral,user_4063,2026-03-25T10:12:00Z,https://example.com/post/356,3748
+357,reddit,This album sounds different from some earlier BTS releases. Some tracks are immediate and others are slower burns.,neutral,user_9646,2026-03-30T10:38:00Z,https://example.com/post/357,3183
+358,reddit,I have listened once and still need a few more plays. People seem to agree on a few highlights.,neutral,user_6766,2026-03-27T19:11:00Z,https://example.com/post/358,2436
+359,critic,The reaction online seems very split but engaged. The album has plenty to analyze.,neutral,user_3194,2026-03-25T03:15:00Z,https://example.com/post/359,2501
+360,youtube,This album sounds different from some earlier BTS releases. The rollout definitely shaped the reactions.,neutral,user_9369,2026-03-26T13:38:00Z,https://example.com/post/360,1129
+361,reddit,I have listened once and still need a few more plays. People seem to agree on a few highlights.,neutral,user_9804,2026-03-31T20:59:00Z,https://example.com/post/361,1419
+362,youtube,This comeback is interesting even if I am undecided on it. The rollout definitely shaped the reactions.,neutral,user_4065,2026-03-25T14:39:00Z,https://example.com/post/362,439
+363,reddit,I am still ranking the songs after my first listen. I can see why it is charting well.,neutral,user_3236,2026-03-23T12:35:00Z,https://example.com/post/363,4140
+364,reddit,The vocals and production stand out more than the lyrics for me. It will be interesting to compare fan and critic reactions.,neutral,user_7809,2026-03-31T14:31:00Z,https://example.com/post/364,1370
+365,youtube,This album sounds different from some earlier BTS releases. The album has plenty to analyze. definitely a comeback conversation starter.,neutral,user_5785,2026-03-20T08:14:00Z,https://example.com/post/365,4404
+366,critic,Some songs work for me more than others on this album. The rollout definitely shaped the reactions.,neutral,user_9115,2026-03-28T16:07:00Z,https://example.com/post/366,4691
+367,reddit,This album sounds different from some earlier BTS releases. Some tracks are immediate and others are slower burns.,neutral,user_9880,2026-03-20T23:28:00Z,https://example.com/post/367,4475
+368,critic,The production is clean and the rollout was huge. People seem to agree on a few highlights. definitely a comeback conversation starter.,neutral,user_5055,2026-03-24T01:28:00Z,https://example.com/post/368,2152
+369,youtube,I can understand why fans are excited about the comeback. I am curious how it will age after a month.,neutral,user_4882,2026-03-23T23:37:00Z,https://example.com/post/369,2872
+370,youtube,I am still ranking the songs after my first listen. The album has plenty to analyze.,neutral,user_3281,2026-03-23T06:51:00Z,https://example.com/post/370,486
+371,critic,I have listened once and still need a few more plays. I can see why it is charting well.,neutral,user_9827,2026-03-22T10:45:00Z,https://example.com/post/371,2397
+372,critic,Some songs work for me more than others on this album. The album has plenty to analyze.,neutral,user_2560,2026-03-22T13:58:00Z,https://example.com/post/372,485
+373,youtube,Some songs work for me more than others on this album. The rollout definitely shaped the reactions.,neutral,user_5090,2026-03-22T22:20:00Z,https://example.com/post/373,2027
+374,critic,The project feels carefully produced and widely discussed. People seem to agree on a few highlights.,neutral,user_5402,2026-03-30T13:24:00Z,https://example.com/post/374,3702
+375,critic,This album sounds different from some earlier BTS releases. I am curious how it will age after a month.,neutral,user_5558,2026-03-31T11:29:00Z,https://example.com/post/375,3998
+376,critic,I can understand why fans are excited about the comeback. The album has plenty to analyze. definitely a comeback conversation starter.,neutral,user_2526,2026-03-31T14:40:00Z,https://example.com/post/376,2934
+377,reddit,I am still ranking the songs after my first listen. I am curious how it will age after a month.,neutral,user_4568,2026-03-26T06:31:00Z,https://example.com/post/377,2199
+378,critic,I can understand why fans are excited about the comeback. Some tracks are immediate and others are slower burns.,neutral,user_3139,2026-03-29T15:50:00Z,https://example.com/post/378,2815
+379,reddit,The reaction online seems very split but engaged. The response has been huge so far. the visuals also helped the experience.,neutral,user_1266,2026-03-21T05:28:00Z,https://example.com/post/379,3739
+380,youtube,ARIRANG has a mix of styles and moods. People seem to agree on a few highlights. the visuals also helped the experience.,neutral,user_5945,2026-03-22T08:05:00Z,https://example.com/post/380,2952
+381,critic,Some songs work for me more than others on this album. I am curious how it will age after a month.,neutral,user_3711,2026-03-20T12:40:00Z,https://example.com/post/381,2502
+382,youtube,This album will probably grow on some listeners over time. It has both pop and more reflective moments.,neutral,user_2559,2026-03-20T06:30:00Z,https://example.com/post/382,638
+383,reddit,I need more time before deciding how I feel about ARIRANG. The album has plenty to analyze. the visuals also helped the experience.,neutral,user_1152,2026-03-20T22:21:00Z,https://example.com/post/383,987
+384,reddit,I am still ranking the songs after my first listen. People seem to agree on a few highlights.,neutral,user_2160,2026-03-23T12:05:00Z,https://example.com/post/384,839
+385,reddit,This album sounds different from some earlier BTS releases. I can see why it is charting well.,neutral,user_3246,2026-03-26T04:41:00Z,https://example.com/post/385,1170
+386,critic,This album sounds different from some earlier BTS releases. There is a lot to unpack on repeat listens.,neutral,user_3688,2026-03-27T11:46:00Z,https://example.com/post/386,1745
+387,critic,The vocals and production stand out more than the lyrics for me. The rollout definitely shaped the reactions.,neutral,user_8248,2026-03-23T02:57:00Z,https://example.com/post/387,823
+388,reddit,I need more time before deciding how I feel about ARIRANG. I am curious how it will age after a month.,neutral,user_6759,2026-03-26T10:50:00Z,https://example.com/post/388,1145
+389,youtube,The production is clean and the rollout was huge. Some tracks are immediate and others are slower burns.,neutral,user_5668,2026-03-31T00:54:00Z,https://example.com/post/389,2471
+390,youtube,The production is clean and the rollout was huge. There is a lot to unpack on repeat listens.,neutral,user_7418,2026-03-24T20:03:00Z,https://example.com/post/390,1960
+391,critic,There are both strong moments and weaker moments here. People seem to agree on a few highlights. i need to revisit this.,neutral,user_2163,2026-03-28T00:23:00Z,https://example.com/post/391,2592
+392,critic,I need more time before deciding how I feel about ARIRANG. People seem to agree on a few highlights.,neutral,user_7895,2026-03-25T17:43:00Z,https://example.com/post/392,1415
+393,youtube,The project feels carefully produced and widely discussed. It will be interesting to compare fan and critic reactions.,neutral,user_1273,2026-03-29T02:00:00Z,https://example.com/post/393,2147
+394,reddit,The production is clean and the rollout was huge. The response has been huge so far.,neutral,user_9300,2026-03-24T20:45:00Z,https://example.com/post/394,4104
+395,reddit,The project feels carefully produced and widely discussed. People seem to agree on a few highlights.,neutral,user_2350,2026-03-30T17:34:00Z,https://example.com/post/395,1250
+396,critic,Some songs work for me more than others on this album. I am curious how it will age after a month.,neutral,user_4329,2026-03-22T17:20:00Z,https://example.com/post/396,3200
+397,reddit,I have listened once and still need a few more plays. I am curious how it will age after a month.,neutral,user_4909,2026-03-20T07:05:00Z,https://example.com/post/397,3559
+398,youtube,This album sounds different from some earlier BTS releases. It will be interesting to compare fan and critic reactions.,neutral,user_6067,2026-03-30T23:42:00Z,https://example.com/post/398,1438
+399,critic,This album sounds different from some earlier BTS releases. The response has been huge so far.,neutral,user_1185,2026-03-22T15:22:00Z,https://example.com/post/399,4284
+400,critic,This comeback is interesting even if I am undecided on it. Some tracks are immediate and others are slower burns. this surprised me.,neutral,user_5403,2026-03-31T03:49:00Z,https://example.com/post/400,240

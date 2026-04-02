@@ -1,0 +1,109 @@
+id,source,text,label
+1,challenge_holdout,"I expected this comeback to be messy, but the melodies kept growing on me and now I replay half the album.",positive
+2,challenge_holdout,"I expected this comeback to be messy, but the vocal layering makes the whole record feel richer with each listen.",positive
+3,challenge_holdout,"I expected this comeback to be messy, but the quieter songs ended up being the highlight for me.",positive
+4,challenge_holdout,"I expected this comeback to be messy, but the chorus on Swim stays in my head for hours.",positive
+5,challenge_holdout,"I expected this comeback to be messy, but the sequencing makes more sense the more I sit with it.",positive
+6,challenge_holdout,"I expected this comeback to be messy, but the emotional payoff lands harder than I expected.",positive
+7,challenge_holdout,"I expected this comeback to be messy, but the album feels ambitious in a way that actually works.",positive
+8,challenge_holdout,"I expected this comeback to be messy, but the songs have more depth than the first reactions suggested.",positive
+9,challenge_holdout,"At first I was unsure, yet the melodies kept growing on me and now I replay half the album.",positive
+10,challenge_holdout,"At first I was unsure, yet the vocal layering makes the whole record feel richer with each listen.",positive
+11,challenge_holdout,"At first I was unsure, yet the quieter songs ended up being the highlight for me.",positive
+12,challenge_holdout,"At first I was unsure, yet the chorus on Swim stays in my head for hours.",positive
+13,challenge_holdout,"At first I was unsure, yet the sequencing makes more sense the more I sit with it.",positive
+14,challenge_holdout,"At first I was unsure, yet the emotional payoff lands harder than I expected.",positive
+15,challenge_holdout,"At first I was unsure, yet the album feels ambitious in a way that actually works.",positive
+16,challenge_holdout,"At first I was unsure, yet the songs have more depth than the first reactions suggested.",positive
+17,challenge_holdout,"Even after the hype cooled down, the melodies kept growing on me and now I replay half the album.",positive
+18,challenge_holdout,"Even after the hype cooled down, the vocal layering makes the whole record feel richer with each listen.",positive
+19,challenge_holdout,"Even after the hype cooled down, the quieter songs ended up being the highlight for me.",positive
+20,challenge_holdout,"Even after the hype cooled down, the chorus on Swim stays in my head for hours.",positive
+21,challenge_holdout,"Even after the hype cooled down, the sequencing makes more sense the more I sit with it.",positive
+22,challenge_holdout,"Even after the hype cooled down, the emotional payoff lands harder than I expected.",positive
+23,challenge_holdout,"Even after the hype cooled down, the album feels ambitious in a way that actually works.",positive
+24,challenge_holdout,"Even after the hype cooled down, the songs have more depth than the first reactions suggested.",positive
+25,challenge_holdout,"I wanted to defend this release, but most of the hooks still feel flat to me.",negative
+26,challenge_holdout,"I wanted to defend this release, but the tracklist drags and the middle section loses momentum.",negative
+27,challenge_holdout,"I wanted to defend this release, but too many songs blur together by the end.",negative
+28,challenge_holdout,"I wanted to defend this release, but it sounds polished without being especially memorable.",negative
+29,challenge_holdout,"I wanted to defend this release, but the emotional parts feel more calculated than moving.",negative
+30,challenge_holdout,"I wanted to defend this release, but I keep remembering the concept more than the music.",negative
+31,challenge_holdout,"I wanted to defend this release, but the ambition does not fully turn into replay value.",negative
+32,challenge_holdout,"I wanted to defend this release, but the choruses are thinner than I expected from BTS.",negative
+33,challenge_holdout,"The rollout made it feel huge, yet most of the hooks still feel flat to me.",negative
+34,challenge_holdout,"The rollout made it feel huge, yet the tracklist drags and the middle section loses momentum.",negative
+35,challenge_holdout,"The rollout made it feel huge, yet too many songs blur together by the end.",negative
+36,challenge_holdout,"The rollout made it feel huge, yet it sounds polished without being especially memorable.",negative
+37,challenge_holdout,"The rollout made it feel huge, yet the emotional parts feel more calculated than moving.",negative
+38,challenge_holdout,"The rollout made it feel huge, yet I keep remembering the concept more than the music.",negative
+39,challenge_holdout,"The rollout made it feel huge, yet the ambition does not fully turn into replay value.",negative
+40,challenge_holdout,"The rollout made it feel huge, yet the choruses are thinner than I expected from BTS.",negative
+41,challenge_holdout,I gave the album a fair chance and most of the hooks still feel flat to me.,negative
+42,challenge_holdout,I gave the album a fair chance and the tracklist drags and the middle section loses momentum.,negative
+43,challenge_holdout,I gave the album a fair chance and too many songs blur together by the end.,negative
+44,challenge_holdout,I gave the album a fair chance and it sounds polished without being especially memorable.,negative
+45,challenge_holdout,I gave the album a fair chance and the emotional parts feel more calculated than moving.,negative
+46,challenge_holdout,I gave the album a fair chance and I keep remembering the concept more than the music.,negative
+47,challenge_holdout,I gave the album a fair chance and the ambition does not fully turn into replay value.,negative
+48,challenge_holdout,I gave the album a fair chance and the choruses are thinner than I expected from BTS.,negative
+49,challenge_holdout,The album is clearly a major event and I still need more time before deciding how much I really like it.,neutral
+50,challenge_holdout,The album is clearly a major event and my opinion keeps shifting depending on which track I return to.,neutral
+51,challenge_holdout,"The album is clearly a major event and the strongest takeaway so far is that it is interesting, not simple.",neutral
+52,challenge_holdout,The album is clearly a major event and I understand both the praise and the criticism.,neutral
+53,challenge_holdout,The album is clearly a major event and it probably needs a few more listens from me.,neutral
+54,challenge_holdout,The album is clearly a major event and I am somewhere between impressed and unconvinced.,neutral
+55,challenge_holdout,The album is clearly a major event and I would rather wait a week before giving a hard rating.,neutral
+56,challenge_holdout,The album is clearly a major event and the conversation around it is easier to judge than the album itself.,neutral
+57,challenge_holdout,I can hear why reactions are split because I still need more time before deciding how much I really like it.,neutral
+58,challenge_holdout,I can hear why reactions are split because my opinion keeps shifting depending on which track I return to.,neutral
+59,challenge_holdout,"I can hear why reactions are split because the strongest takeaway so far is that it is interesting, not simple.",neutral
+60,challenge_holdout,I can hear why reactions are split because I understand both the praise and the criticism.,neutral
+61,challenge_holdout,I can hear why reactions are split because it probably needs a few more listens from me.,neutral
+62,challenge_holdout,I can hear why reactions are split because I am somewhere between impressed and unconvinced.,neutral
+63,challenge_holdout,I can hear why reactions are split because I would rather wait a week before giving a hard rating.,neutral
+64,challenge_holdout,I can hear why reactions are split because the conversation around it is easier to judge than the album itself.,neutral
+65,challenge_holdout,"There are moments I enjoy, although I still need more time before deciding how much I really like it.",neutral
+66,challenge_holdout,"There are moments I enjoy, although my opinion keeps shifting depending on which track I return to.",neutral
+67,challenge_holdout,"There are moments I enjoy, although the strongest takeaway so far is that it is interesting, not simple.",neutral
+68,challenge_holdout,"There are moments I enjoy, although I understand both the praise and the criticism.",neutral
+69,challenge_holdout,"There are moments I enjoy, although it probably needs a few more listens from me.",neutral
+70,challenge_holdout,"There are moments I enjoy, although I am somewhere between impressed and unconvinced.",neutral
+71,challenge_holdout,"There are moments I enjoy, although I would rather wait a week before giving a hard rating.",neutral
+72,challenge_holdout,"There are moments I enjoy, although the conversation around it is easier to judge than the album itself.",neutral
+1000,challenge_holdout,I love the melodies on ARIRANG and the whole album feels rewarding.,positive
+1001,challenge_holdout,This comeback sounds fresh and emotionally strong to me.,positive
+1002,challenge_holdout,The vocals are beautiful and I keep replaying the record.,positive
+1003,challenge_holdout,ARIRANG exceeded my expectations and the songs feel memorable.,positive
+1004,challenge_holdout,"The album is cohesive, exciting, and easy to revisit.",positive
+1005,challenge_holdout,This is one of my favorite BTS releases in recent years.,positive
+1006,challenge_holdout,The production is rich and the chorus on Swim is fantastic.,positive
+1007,challenge_holdout,I enjoyed the project far more than I expected to.,positive
+1008,challenge_holdout,The record feels ambitious in the best possible way.,positive
+1009,challenge_holdout,The album keeps getting better every time I listen.,positive
+1010,challenge_holdout,The songwriting is strong and the emotional payoff works.,positive
+1011,challenge_holdout,I think ARIRANG is a very successful comeback.,positive
+1012,challenge_holdout,I found the album dull and I will not replay most of it.,negative
+1013,challenge_holdout,The comeback feels overlong and several songs are forgettable.,negative
+1014,challenge_holdout,I expected more from the hooks and the album left me cold.,negative
+1015,challenge_holdout,ARIRANG sounds polished but not especially memorable to me.,negative
+1016,challenge_holdout,The tracklist drags and the choruses feel weak.,negative
+1017,challenge_holdout,"I wanted to like it, but the project feels underwhelming.",negative
+1018,challenge_holdout,The concept is stronger than the actual music here.,negative
+1019,challenge_holdout,Most songs blend together and the album lacks impact.,negative
+1020,challenge_holdout,I do not think this is one of BTSs stronger releases.,negative
+1021,challenge_holdout,The emotional moments feel forced instead of moving.,negative
+1022,challenge_holdout,"I was excited, but the album did not deliver for me.",negative
+1023,challenge_holdout,The title track never really lands and the rest is uneven.,negative
+1024,challenge_holdout,"The album is interesting, but I still need more listens.",neutral
+1025,challenge_holdout,I can understand both the praise and the criticism so far.,neutral
+1026,challenge_holdout,"Some tracks work for me and some do not, so I am undecided.",neutral
+1027,challenge_holdout,The production is polished and the reactions are intense.,neutral
+1028,challenge_holdout,I am not ready to rate the album yet.,neutral
+1029,challenge_holdout,"The comeback is clearly important, but I need more time with it.",neutral
+1030,challenge_holdout,"There are highlights here, though my overall opinion is mixed.",neutral
+1031,challenge_holdout,"I see why people are discussing it, even if I am unsure.",neutral
+1032,challenge_holdout,"The album feels ambitious, but I am still forming my view.",neutral
+1033,challenge_holdout,My opinion keeps changing after each listen.,neutral
+1034,challenge_holdout,I would call ARIRANG interesting more than amazing or bad.,neutral
+1035,challenge_holdout,The rollout was huge and the music will take time to judge.,neutral
