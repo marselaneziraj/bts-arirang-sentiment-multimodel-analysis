@@ -250,29 +250,6 @@ models/distilbert/final/
 
 Once that exists, you can use `distilbert` in the API and dashboard like the other models.
 
----
-
-## Example workflow for GitHub presentation
-
-A strong way to explain this project in interviews or on your CV:
-
-> Built a multi-model sentiment analysis system for public reactions to BTS's ARIRANG using API-collected YouTube and Reddit comments, TF-IDF baselines, DistilBERT support, a FastAPI inference service, and a Streamlit dashboard for interactive prediction.
-
----
-
-## What makes this project strong for a portfolio
-
-- clear **end-to-end structure**
-- multiple **classical NLP baselines**
-- optional **transformer upgrade path**
-- deployable **API layer**
-- interactive **dashboard**
-- reproducible **training pipeline**
-- realistic **evaluation artifacts**
-- ready to push to **GitHub**
-
----
-
 ## Notes
 
 - The included data is a **seed/demo dataset** so the project works immediately.
