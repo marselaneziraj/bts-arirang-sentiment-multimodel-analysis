@@ -1,7 +1,10 @@
-__pycache__/
-*.pyc
-.venv/
 .env
-.cache/
-.pytest_cache/
+__pycache__/
 .ipynb_checkpoints/
+*.zip
+*.pt
+*.bin
+*.safetensors
+*.pkl
+*.joblib
+models/distilbert/
